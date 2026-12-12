@@ -4,7 +4,7 @@ const bcrypt= require('bcrypt');
 const jwt=require('jsonwebtoken');
 const userModel=require('./models/userSchema')
 const foodModel=require('./models/foodSchema')
-const trackModel=require('./models/trackSchema')-
+const trackModel=require('./models/trackSchema')
 require('dotenv').config();
 const helmet = require('helmet')
 const limiter=require('express-rate-limit')
@@ -242,7 +242,7 @@ app.get("/users",middleware,AuthMiddleware,async(req,res)=>{
 })
 
 
-app.listen(process.env.port,()=>{
+app.listen(process.env.PORT || 3000, () => {
     console.log("Server is running on port 3000");
 })
 
